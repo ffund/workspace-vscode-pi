@@ -93,3 +93,16 @@ plan mode and transcript with deepseek-v4-flash.
 - No rules or skills for a particular lab in the image.
 - `tour.mjs` does the course's tour question in the browser (key from `.env`, `pi` in the terminal, agent's questions, plan, execute, Run
   button): passed, and the course's grader gave the result full marks.
+
+## Slow first terminal
+On PrairieLearn, "New Terminal" did nothing for at least 3 s when clicked soon after the page loaded; then the terminal appeared.
+`terminal-start.mjs` clicks it as soon as the editor shows (new container, 0.4 CPU, 4 at a time, 2 runs each). Seconds from click to shell:
+
+| | run 1 | run 2 |
+|---|---|---|
+| this image | 4.3 | 5.2 |
+| PrairieLearn's image | 2.3 | 5.4 |
+| this image, without the memory settings | 4.7 | 3.0 |
+| this image, without python-envs | 4.2 | 4.7 |
+
+No clear difference: the delay is VS Code starting up. Not measured on PrairieLearn with its own image.
