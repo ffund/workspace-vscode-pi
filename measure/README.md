@@ -74,3 +74,9 @@ disconnect test). Agents: `agents.sh` in the container, with `mock_llm.py`. pi w
 - Transcripts (`save-sessions.ts`): `agent-sessions.jsonl.gz` was byte for byte the same as pi's own session files after a turn, after pi was
   killed (SIGKILL) in the middle of a task, and after a restart with `-c`, which resumed the session.
 - `ripgrep` and `fd-find` are in the Dockerfile (pi otherwise downloads them at each start, and `PI_OFFLINE=1` stops that).
+
+## Terminals and the venv
+- Terminals and pi use `/home/coder/.venv/bin/python` (with torch) without activation, because it is on PATH.
+- In December, VS Code typed Ctrl+C and `source .../activate` into a terminal and stopped OpenCode there. `ctrlc.mjs` starts a program in a
+  terminal while VS Code is loading: in 3 runs each it kept running, both in the Fa26 image and with this repo's settings. So the problem was
+  not reproduced, and the settings that turn activation off are not proven to be what prevents it.

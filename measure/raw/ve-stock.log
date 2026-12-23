@@ -1,0 +1,10 @@
+stock venv no browser 55 {"server":[1,26],"launcher":[1,25]}
+stock venv connected 331 {"server":[1,148],"extensionHost":[1,113],"launcher":[1,25],"fileWatcher":[1,21],"jsonServer":[1,20]}
+stock venv notebook open 455 {"extensionHost":[1,167],"server":[1,147],"jedi":[1,43],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,22],"jsonServer":[1,20]}
+stock venv terminal open 457 {"extensionHost":[1,167],"server":[1,147],"jedi":[1,43],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,22],"jsonServer":[1,20]}
+stock notebook elements: 3
+stock terminals: 1
+/home/coder/.venv/bin/python
+/opt/node/bin/pi
+/home/coder/.venv
+VENV=

@@ -1,0 +1,10 @@
+repo venv no browser 46 {"server":[1,21],"launcher":[1,20]}
+repo venv connected 171 {"extensionHost":[1,74],"server":[1,51],"launcher":[1,21],"fileWatcher":[1,20]}
+repo venv notebook open 261 {"extensionHost":[1,121],"server":[1,69],"ptyHost":[1,25],"fileWatcher":[1,21],"launcher":[1,21]}
+repo venv terminal open 253 {"extensionHost":[1,125],"server":[1,53],"ptyHost":[1,27],"fileWatcher":[1,21],"launcher":[1,21]}
+repo notebook elements: 3
+repo terminals: 1
+/home/coder/.venv/bin/python
+/opt/node/bin/pi
+/home/coder/.venv
+VENV=

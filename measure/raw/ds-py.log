@@ -1,0 +1,9 @@
+Output:
+
+```
+/home/coder/.venv/bin/python
+2.9.1+cpu
+```
+
+So the interpreter on PATH is the workspace virtualenv (`/home/coder/.venv/bin/python`), with PyTorch **2.9.1+cpu** (CPU-only build) installed.
+"modelId":"deepseek-v4-flash"

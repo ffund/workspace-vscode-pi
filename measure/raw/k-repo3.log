@@ -1,0 +1,13 @@
+repo k3 no browser 45 {"server":[1,20],"launcher":[1,20]}
+repo k3 connected 168 {"extensionHost":[1,72],"server":[1,50],"fileWatcher":[1,21],"launcher":[1,20]}
+repo k3 notebook open 250 {"extensionHost":[1,127],"server":[1,51],"ptyHost":[1,25],"fileWatcher":[1,21],"launcher":[1,20]}
+repo k3 terminal open 253 {"extensionHost":[1,128],"server":[1,51],"ptyHost":[1,27],"fileWatcher":[1,21],"launcher":[1,20]}
+repo notebook elements: 3
+repo terminals: 1
+kernels after Ctrl+Enter: 1
+output shown: true
+/usr/lib/code-server/lib/node /usr/lib/code-server/out/node/entry  => NODE_OPTIONS=--max-semi-space-size=1 --require=/opt/vscode-config/preload.cjs MALLOC_MMAP_THRESHOLD_=65536 MALLOC_ARENA_MAX=1 MALLOC_TRIM_THRESHOLD_=131072 
+/usr/lib/code-server/lib/node --dns-result-order=ipv4first /usr/lib/code-server/lib/vscode => 
+sleep 987  => 
+/home/coder/.venv/bin/python -m ipykernel_launcher --f=/home/coder/.local/share/jupyter/ru => 
+bash -c for p in $(pgrep -f '[i]pykernel_launcher|^sleep 987|extensionHost|out/node/entry' =>

@@ -134,3 +134,23 @@
 {"variant":"repo","rep":"r3","stage":"notebook open","total":248,"kernel_slab":73,"procs":{"extensionHost":[1,125],"server":[1,52],"ptyHost":[1,25],"launcher":[1,21],"fileWatcher":[1,21]}}
 {"variant":"repo","rep":"k2","stage":"terminal open","total":256,"kernel_slab":74,"procs":{"extensionHost":[1,129],"server":[1,52],"ptyHost":[1,27],"fileWatcher":[1,21],"launcher":[1,20]}}
 {"variant":"repo","rep":"r3","stage":"terminal open","total":251,"kernel_slab":74,"procs":{"extensionHost":[1,126],"server":[1,51],"ptyHost":[1,27],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"repo","rep":"venv","stage":"no browser","total":45,"kernel_slab":65,"procs":{"launcher":[1,21],"server":[1,20]}}
+{"variant":"stock","rep":"venv","stage":"no browser","total":56,"kernel_slab":66,"procs":{"server":[1,26],"launcher":[1,25]}}
+{"variant":"repo","rep":"venv","stage":"connected","total":170,"kernel_slab":71,"procs":{"extensionHost":[1,74],"server":[1,49],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"stock","rep":"venv","stage":"connected","total":351,"kernel_slab":75,"procs":{"server":[1,169],"extensionHost":[1,112],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}}
+{"variant":"repo","rep":"venv","stage":"notebook open","total":248,"kernel_slab":73,"procs":{"extensionHost":[1,125],"server":[1,51],"ptyHost":[1,25],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"stock","rep":"venv","stage":"notebook open","total":429,"kernel_slab":79,"procs":{"server":[1,166],"extensionHost":[1,166],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}}
+{"variant":"repo","rep":"venv","stage":"terminal open","total":251,"kernel_slab":74,"procs":{"extensionHost":[1,126],"server":[1,51],"ptyHost":[1,27],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"stock","rep":"venv","stage":"terminal open","total":431,"kernel_slab":78,"procs":{"server":[1,166],"extensionHost":[1,166],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}}
+{"variant":"repo","rep":"venv","stage":"no browser","total":46,"kernel_slab":65,"procs":{"server":[1,21],"launcher":[1,20]}}
+{"variant":"stock","rep":"venv","stage":"no browser","total":55,"kernel_slab":66,"procs":{"server":[1,26],"launcher":[1,25]}}
+{"variant":"repo","rep":"venv","stage":"connected","total":171,"kernel_slab":71,"procs":{"extensionHost":[1,74],"server":[1,51],"launcher":[1,21],"fileWatcher":[1,20]}}
+{"variant":"stock","rep":"venv","stage":"connected","total":331,"kernel_slab":75,"procs":{"server":[1,148],"extensionHost":[1,113],"launcher":[1,25],"fileWatcher":[1,21],"jsonServer":[1,20]}}
+{"variant":"repo","rep":"venv","stage":"notebook open","total":261,"kernel_slab":74,"procs":{"extensionHost":[1,121],"server":[1,69],"ptyHost":[1,25],"fileWatcher":[1,21],"launcher":[1,21]}}
+{"variant":"stock","rep":"venv","stage":"notebook open","total":455,"kernel_slab":80,"procs":{"extensionHost":[1,167],"server":[1,147],"jedi":[1,43],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,22],"jsonServer":[1,20]}}
+{"variant":"repo","rep":"venv","stage":"terminal open","total":253,"kernel_slab":74,"procs":{"extensionHost":[1,125],"server":[1,53],"ptyHost":[1,27],"fileWatcher":[1,21],"launcher":[1,21]}}
+{"variant":"stock","rep":"venv","stage":"terminal open","total":457,"kernel_slab":79,"procs":{"extensionHost":[1,167],"server":[1,147],"jedi":[1,43],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,22],"jsonServer":[1,20]}}
+{"variant":"repo","rep":"k3","stage":"no browser","total":45,"kernel_slab":65,"procs":{"server":[1,20],"launcher":[1,20]}}
+{"variant":"repo","rep":"k3","stage":"connected","total":168,"kernel_slab":71,"procs":{"extensionHost":[1,72],"server":[1,50],"fileWatcher":[1,21],"launcher":[1,20]}}
+{"variant":"repo","rep":"k3","stage":"notebook open","total":250,"kernel_slab":73,"procs":{"extensionHost":[1,127],"server":[1,51],"ptyHost":[1,25],"fileWatcher":[1,21],"launcher":[1,20]}}
+{"variant":"repo","rep":"k3","stage":"terminal open","total":253,"kernel_slab":74,"procs":{"extensionHost":[1,128],"server":[1,51],"ptyHost":[1,27],"fileWatcher":[1,21],"launcher":[1,20]}}

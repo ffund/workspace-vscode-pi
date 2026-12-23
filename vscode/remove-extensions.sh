@@ -11,3 +11,11 @@ rm -rf json-language-features typescript-language-features html-language-feature
 cd /home/coder/.local/share/code-server/extensions
 rm -rf mechatroner.rainbow-csv-* fcrespo82.markdown-table-formatter-* kevinrose.vsc-python-indent-* ms-python.debugpy-* \
     ms-toolsai.vscode-jupyter-slideshow-* ms-toolsai.vscode-jupyter-cell-tags-*
+# Take them out of the list of installed extensions too: otherwise VS Code warns about "invalid extensions".
+python3 - <<'PY'
+import json, os
+entries = json.load(open("extensions.json"))
+kept = [e for e in entries if os.path.isdir(e["relativeLocation"])]
+with open("extensions.json", "w") as f: json.dump(kept, f)   # written in place, so that it still belongs to the same user
+print("installed extensions:", ", ".join(sorted(e["identifier"]["id"] for e in kept)))
+PY

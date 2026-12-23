@@ -28,6 +28,11 @@ for (const name of names) {
     await page.keyboard.press("Control+Backquote"); await sleep(6); await log("terminal open", 30);
     await page.screenshot({ path: `${process.env.SHOTS}/${c}.png` }); console.log(name, "notebook elements:", ok);
     console.log(name, "terminals:", await page.locator(".terminal-wrapper").count());
+    if (process.env.VENVCHECK) { // does VS Code type into a new terminal, and which Python does a terminal use without activation?
+      await sleep(3); await page.screenshot({ path: `${process.env.SHOTS}/${c}-newterm.png` });
+      await page.locator(".terminal-wrapper").first().click(); await page.keyboard.type("(which python pi; python -c 'import torch,sys;print(sys.prefix)'; echo VENV=$VIRTUAL_ENV) > /tmp/venv.txt 2>&1\n"); await sleep(12);
+      console.log(d("exec", c, "cat", "/tmp/venv.txt"));
+    }
     if (process.env.ENVCHECK) { // do a notebook kernel and a terminal inherit VS Code's memory settings?
       await page.locator(".terminal-wrapper").first().click(); await page.keyboard.type("sleep 987\n"); await sleep(2);
       await page.locator(".notebook-editor .cell-list-container .monaco-editor").first().click(); await page.keyboard.press("Control+Enter"); await sleep(12);

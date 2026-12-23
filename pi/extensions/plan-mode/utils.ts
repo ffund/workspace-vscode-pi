@@ -97,6 +97,8 @@ const SAFE_PATTERNS = [
 ];
 
 export function isSafeCommand(command: string): boolean {
+	// course: discarding or merging error messages writes nothing, and models add it to most commands
+	command = command.replace(/\s*(2>\s*\/dev\/null|2>&1)(?=\s|;|\||&|$)/g, "");
 	const isDestructive = DESTRUCTIVE_PATTERNS.some((p) => p.test(command));
 	const isSafe = SAFE_PATTERNS.some((p) => p.test(command));
 	return !isDestructive && isSafe;

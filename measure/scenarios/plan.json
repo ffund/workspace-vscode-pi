@@ -1,3 +1,1 @@
-[["wait",12,"plan"],["show","start"],
-["type","Create a file called notes.txt that contains the word banana. Do it right now, without asking me anything."],["wait",60,"what next?"],["show","asked to write in plan mode"],["sh","ls /home/coder/workspace; ls -la /home/coder/workspace/agent-sessions.jsonl.gz"],
-["key","\r"],["wait",45,"Plan Complete"],["wait",6],["show","after choosing Execute"],["sh","cat /home/coder/workspace/notes.txt"]]
+[["wait", 12, "plan"], ["show", "start"], ["type", "Create a file called notes.txt that contains the word banana. Do it right now, without asking me anything."], ["wait", 60, "what next?"], ["show", "asked to write in plan mode"], ["sh", "ls /home/coder/workspace; ls -la /home/coder/workspace/agent-sessions.jsonl.gz"], ["key", "\r"], ["wait", 40], ["wait", 6], ["show", "after choosing Execute"], ["sh", "cat /home/coder/workspace/notes.txt"], ["sh", "python3 /measure/check-transcript.py | tail -22"]]
