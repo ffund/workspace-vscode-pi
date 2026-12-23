@@ -106,3 +106,6 @@ On PrairieLearn, "New Terminal" did nothing for at least 3 s when clicked soon a
 | this image, without python-envs | 4.2 | 4.7 |
 
 No clear difference: the delay is VS Code starting up. Not measured on PrairieLearn with its own image.
+
+## `2026-12-23.3`
+A skill in the workspace's `.agents/skills` loads, with no "Trust project folder?" prompt; transcripts are still saved.

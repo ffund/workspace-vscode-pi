@@ -16,3 +16,8 @@ It is set up so that VS Code, the agent and a small training run fit together in
 Students start the agent with `pi` in the terminal; `pi -c` continues the last session, and `/resume` lists earlier ones.
 
 Build: `docker build -t <name> .`, then test it with `measure/test-image.sh`. Published as [`ffund/workspace-vscode-pi`](https://hub.docker.com/r/ffund/workspace-vscode-pi).
+
+## Skills and rules for one question
+pi loads `AGENTS.md` and `.agents/skills/<name>/SKILL.md` from the workspace, so a PrairieLearn question can provide them in its `workspace/`
+folder, or from `serverFilesCourse` with `_workspace_files` in `server.py`; nothing has to be added to the image. `defaultProjectTrust` in
+`pi/settings.json` keeps pi from asking the student whether to trust the folder.

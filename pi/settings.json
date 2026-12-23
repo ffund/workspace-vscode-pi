@@ -2,6 +2,7 @@
   "defaultProvider": "NRP",
   "defaultModel": "deepseek-v4-flash",
   "extensions": ["/opt/pi-config/extensions/plan-mode", "/opt/pi-config/extensions/question.ts", "/opt/pi-config/extensions/save-sessions.ts", "/opt/pi-config/extensions/keyless-kilo.ts"],
+  "defaultProjectTrust": "always",
   "quietStartup": "header",
   "enableInstallTelemetry": false
 }
