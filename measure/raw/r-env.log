@@ -1,0 +1,10 @@
+repo env no browser 45 {"server":[1,21],"launcher":[1,20]}
+repo env connected 160 {"extensionHost":[1,67],"server":[1,48],"launcher":[1,20],"fileWatcher":[1,19]}
+repo env notebook open 234 {"extensionHost":[1,116],"server":[1,51],"ptyHost":[1,23],"launcher":[1,20],"fileWatcher":[1,19]}
+repo env terminal open 238 {"extensionHost":[1,117],"server":[1,51],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}
+repo notebook elements: 3
+repo terminals: 1
+/usr/lib/code-server/lib/node /usr/lib/code-server/out/node/entry  => NODE_OPTIONS=--max-semi-space-size=1 --require=/opt/vscode-config/preload.cjs MALLOC_MMAP_THRESHOLD_=65536 MALLOC_ARENA_MAX=1 MALLOC_TRIM_THRESHOLD_=131072 
+/usr/lib/code-server/lib/node --dns-result-order=ipv4first /usr/lib/code-server/lib/vscode => MALLOC_MMAP_THRESHOLD_=65536 MALLOC_ARENA_MAX=1 MALLOC_TRIM_THRESHOLD_=131072 
+sleep 987  => 
+bash -c for p in $(pgrep -f 'ipykernel|^sleep 987|extensionHost|out/node/entry'); do echo  =>

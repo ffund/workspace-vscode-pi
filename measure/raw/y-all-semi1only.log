@@ -1,0 +1,6 @@
+all-semi1only 3 no browser 45 {"server":[1,21],"launcher":[1,20]}
+all-semi1only 3 connected 162 {"extensionHost":[1,67],"server":[1,50],"launcher":[1,20],"fileWatcher":[1,19]}
+all-semi1only 3 notebook open 232 {"extensionHost":[1,111],"server":[1,53],"ptyHost":[1,23],"launcher":[1,20],"fileWatcher":[1,19]}
+all-semi1only 3 terminal open 235 {"extensionHost":[1,115],"server":[1,51],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}
+all-semi1only notebook elements: 3
+all-semi1only terminals: 1

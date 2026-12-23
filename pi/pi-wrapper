@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -e
+# pi's settings folder, made again in each container; the extensions, skills and rules are read from the image.
+C=/opt/pi-config
+export PI_CODING_AGENT_DIR="${PI_CODING_AGENT_DIR:-/tmp/pi-config}"
+mkdir -p "${PI_CODING_AGENT_DIR}"
+cp "${C}/models.json" "${PI_CODING_AGENT_DIR}/models.json"
+cp "${C}/AGENTS.md" "${PI_CODING_AGENT_DIR}/AGENTS.md"   # global rules, loaded in every session
+[[ -f "${PI_CODING_AGENT_DIR}/settings.json" ]] || cp "${C}/settings.json" "${PI_CODING_AGENT_DIR}/settings.json"
+# The sessions are kept in the workspace home, so that they are still there when the workspace is launched again.
+export PI_CODING_AGENT_SESSION_DIR=/home/coder/workspace/.pi-sessions PI_TELEMETRY=0
+# No downloads and no "update available" notice at startup (requests to the model are not affected). rg and fd are in the image.
+export PI_OFFLINE=1
+case "${1:-}" in install|remove|uninstall|update|list|config|auth|mcp) exec /opt/node/bin/pi "$@";; esac
+exec /opt/node/bin/pi --plan "$@"

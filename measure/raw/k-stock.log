@@ -1,0 +1,13 @@
+stock k no browser 55 {"server":[1,27],"launcher":[1,25]}
+stock k connected 346 {"server":[1,164],"extensionHost":[1,112],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}
+stock k notebook open 430 {"extensionHost":[1,169],"server":[1,164],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}
+stock k terminal open 432 {"extensionHost":[1,169],"server":[1,164],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}
+stock notebook elements: 3
+stock terminals: 1
+kernels after Ctrl+Enter: 1
+output shown: true
+/usr/lib/code-server/lib/node /usr/lib/code-server/out/node/entry  => 
+/usr/lib/code-server/lib/node --dns-result-order=ipv4first /usr/lib/code-server/lib/vscode => 
+sleep 987  => 
+/home/coder/.venv/bin/python -m ipykernel_launcher --f=/home/coder/.local/share/jupyter/ru => 
+bash -c for p in $(pgrep -f '[i]pykernel_launcher|^sleep 987|extensionHost|out/node/entry' =>

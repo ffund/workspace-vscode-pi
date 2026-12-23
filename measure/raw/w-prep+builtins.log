@@ -1,0 +1,6 @@
+prep+builtins 2 no browser 56 {"server":[1,27],"launcher":[1,24]}
+prep+builtins 2 connected 249 {"server":[1,126],"extensionHost":[1,73],"launcher":[1,25],"fileWatcher":[1,21]}
+prep+builtins 2 notebook open 344 {"server":[1,144],"extensionHost":[1,124],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,21]}
+prep+builtins 2 terminal open 347 {"server":[1,144],"extensionHost":[1,124],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,21]}
+prep+builtins notebook elements: 3
+prep+builtins terminals: 1

@@ -1,0 +1,10 @@
+prepared tabs no browser 55 {"server":[1,26],"launcher":[1,25]}
+prepared tabs connected 264 {"server":[1,139],"extensionHost":[1,74],"launcher":[1,25],"fileWatcher":[1,20]}
+prepared tabs notebook open 346 {"extensionHost":[1,142],"server":[1,128],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,20]}
+prepared tabs terminal open 349 {"extensionHost":[1,142],"server":[1,128],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,20]}
+prepared notebook elements: 3
+prepared terminals: 1
+prepared tabs second browser 574 {"extensionHost":[2,253],"server":[1,199],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25]}
+prepared tabs second browser killed 50 s ago 574 {"extensionHost":[2,253],"server":[1,199],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25]}
+prepared tabs another tab 758 {"extensionHost":[3,363],"server":[1,228],"fileWatcher":[3,102],"ptyHost":[1,28],"launcher":[1,25],"pet":[3,4],"otherNode":[4,3]}
+prepared tabs that tab closed 578 {"server":[1,228],"extensionHost":[2,225],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25],"otherNode":[4,3]}

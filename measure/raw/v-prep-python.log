@@ -1,0 +1,5 @@
+prep-python 1 no browser 56 {"server":[1,27],"launcher":[1,25]}
+prep-python 1 connected 252 {"server":[1,139],"extensionHost":[1,65],"launcher":[1,25],"fileWatcher":[1,20]}
+prep-python 1 notebook open 330 {"server":[1,184],"extensionHost":[1,97],"launcher":[1,25],"fileWatcher":[1,20]}
+prep-python 1 terminal open 331 {"server":[1,184],"extensionHost":[1,98],"launcher":[1,25],"fileWatcher":[1,20]}
+prep-python notebook elements: 3

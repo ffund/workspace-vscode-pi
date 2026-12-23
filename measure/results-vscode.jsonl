@@ -1,0 +1,136 @@
+{"variant":"prepared","rep":"t","stage":"no browser","total":55,"kernel_slab":163,"procs":{}}
+{"variant":"prepared","rep":"t","stage":"connected","total":271,"kernel_slab":175,"procs":{}}
+{"variant":"prepared","rep":"t","stage":"notebook open","total":395,"kernel_slab":179,"procs":{}}
+{"variant":"prepared","rep":"t","stage":"terminal open","total":395,"kernel_slab":179,"procs":{}}
+{"variant":"prep+semi1","rep":"1","stage":"no browser","total":47,"kernel_slab":68,"procs":{"server":[1,21],"launcher":[1,21]}}
+{"variant":"stock","rep":"1","stage":"no browser","total":55,"kernel_slab":66,"procs":{"server":[1,26],"launcher":[1,24]}}
+{"variant":"prepared","rep":"1","stage":"no browser","total":55,"kernel_slab":68,"procs":{"server":[1,26],"launcher":[1,25]}}
+{"variant":"prep-jupyter","rep":"1","stage":"no browser","total":56,"kernel_slab":71,"procs":{"server":[1,27],"launcher":[1,25]}}
+{"variant":"prep-allUserExt","rep":"1","stage":"no browser","total":56,"kernel_slab":82,"procs":{"server":[1,27],"launcher":[1,25]}}
+{"variant":"prep-python","rep":"1","stage":"no browser","total":56,"kernel_slab":79,"procs":{"server":[1,27],"launcher":[1,25]}}
+{"variant":"prep+semi1","rep":"1","stage":"connected","total":233,"kernel_slab":74,"procs":{"server":[1,113],"extensionHost":[1,74],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"prepared","rep":"1","stage":"connected","total":257,"kernel_slab":75,"procs":{"server":[1,133],"extensionHost":[1,73],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"prep-jupyter","rep":"1","stage":"connected","total":285,"kernel_slab":78,"procs":{"server":[1,160],"extensionHost":[1,74],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"stock","rep":"1","stage":"connected","total":343,"kernel_slab":75,"procs":{"server":[1,160],"extensionHost":[1,114],"launcher":[1,24],"fileWatcher":[1,20],"jsonServer":[1,20]}}
+{"variant":"prep-allUserExt","rep":"1","stage":"connected","total":232,"kernel_slab":88,"procs":{"server":[1,121],"extensionHost":[1,62],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep-python","rep":"1","stage":"connected","total":252,"kernel_slab":86,"procs":{"server":[1,139],"extensionHost":[1,65],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep+semi1","rep":"1","stage":"notebook open","total":374,"kernel_slab":77,"procs":{"server":[1,162],"extensionHost":[1,139],"ptyHost":[1,25],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"prepared","rep":"1","stage":"notebook open","total":346,"kernel_slab":78,"procs":{"extensionHost":[1,138],"server":[1,131],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"prep-jupyter","rep":"1","stage":"notebook open","total":372,"kernel_slab":80,"procs":{"server":[1,195],"extensionHost":[1,100],"launcher":[1,25],"ptyHost":[1,25],"fileWatcher":[1,21]}}
+{"variant":"stock","rep":"1","stage":"notebook open","total":508,"kernel_slab":80,"procs":{"server":[1,193],"extensionHost":[1,174],"jedi":[1,44],"ptyHost":[1,25],"launcher":[1,24],"fileWatcher":[1,22],"jsonServer":[1,20]}}
+{"variant":"prep-allUserExt","rep":"1","stage":"notebook open","total":272,"kernel_slab":88,"procs":{"server":[1,161],"extensionHost":[1,62],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep-python","rep":"1","stage":"notebook open","total":330,"kernel_slab":87,"procs":{"server":[1,184],"extensionHost":[1,97],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep+semi1","rep":"1","stage":"terminal open","total":374,"kernel_slab":77,"procs":{"server":[1,162],"extensionHost":[1,139],"ptyHost":[1,25],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"prepared","rep":"1","stage":"terminal open","total":346,"kernel_slab":78,"procs":{"extensionHost":[1,138],"server":[1,131],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"prep-jupyter","rep":"1","stage":"terminal open","total":379,"kernel_slab":80,"procs":{"server":[1,195],"extensionHost":[1,105],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"stock","rep":"1","stage":"terminal open","total":509,"kernel_slab":80,"procs":{"server":[1,193],"extensionHost":[1,174],"jedi":[1,44],"ptyHost":[1,26],"launcher":[1,24],"fileWatcher":[1,22],"jsonServer":[1,20]}}
+{"variant":"prep-python","rep":"1","stage":"terminal open","total":331,"kernel_slab":87,"procs":{"server":[1,184],"extensionHost":[1,98],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep-allUserExt","rep":"1","stage":"terminal open","total":304,"kernel_slab":90,"procs":{"server":[1,162],"extensionHost":[1,67],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep+old128","rep":"2","stage":"no browser","total":48,"kernel_slab":68,"procs":{"server":[1,22],"launcher":[1,21]}}
+{"variant":"prep+trim+old128","rep":"2","stage":"no browser","total":45,"kernel_slab":68,"procs":{"server":[1,20],"launcher":[1,20]}}
+{"variant":"prep-colab","rep":"2","stage":"no browser","total":56,"kernel_slab":68,"procs":{"server":[1,27],"launcher":[1,25]}}
+{"variant":"prep+trim","rep":"2","stage":"no browser","total":54,"kernel_slab":68,"procs":{"server":[1,26],"launcher":[1,24]}}
+{"variant":"prep+builtins","rep":"2","stage":"no browser","total":56,"kernel_slab":79,"procs":{"server":[1,27],"launcher":[1,24]}}
+{"variant":"prepared","rep":"tabs","stage":"no browser","total":55,"kernel_slab":68,"procs":{"server":[1,26],"launcher":[1,25]}}
+{"variant":"prepared","rep":"2","stage":"no browser","total":55,"kernel_slab":68,"procs":{"server":[1,26],"launcher":[1,25]}}
+{"variant":"prep+grace30","rep":"tabs","stage":"no browser","total":56,"kernel_slab":68,"procs":{"server":[1,27],"launcher":[1,25]}}
+{"variant":"prep+old128","rep":"2","stage":"connected","total":245,"kernel_slab":74,"procs":{"server":[1,125],"extensionHost":[1,73],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"prep+trim+old128","rep":"2","stage":"connected","total":166,"kernel_slab":74,"procs":{"extensionHost":[1,66],"server":[1,56],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"prepared","rep":"2","stage":"connected","total":272,"kernel_slab":75,"procs":{"server":[1,146],"extensionHost":[1,76],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"prep+builtins","rep":"2","stage":"connected","total":249,"kernel_slab":85,"procs":{"server":[1,126],"extensionHost":[1,73],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"prepared","rep":"tabs","stage":"connected","total":264,"kernel_slab":75,"procs":{"server":[1,139],"extensionHost":[1,74],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep-colab","rep":"2","stage":"connected","total":258,"kernel_slab":75,"procs":{"server":[1,134],"extensionHost":[1,74],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep+trim","rep":"2","stage":"connected","total":199,"kernel_slab":75,"procs":{"server":[1,84],"extensionHost":[1,67],"launcher":[1,24],"fileWatcher":[1,19]}}
+{"variant":"prep+grace30","rep":"tabs","stage":"connected","total":264,"kernel_slab":75,"procs":{"server":[1,141],"extensionHost":[1,73],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep+old128","rep":"2","stage":"notebook open","total":320,"kernel_slab":77,"procs":{"extensionHost":[1,141],"server":[1,107],"ptyHost":[1,25],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"prep+trim+old128","rep":"2","stage":"notebook open","total":250,"kernel_slab":77,"procs":{"extensionHost":[1,126],"server":[1,55],"ptyHost":[1,24],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"prep+builtins","rep":"2","stage":"notebook open","total":344,"kernel_slab":88,"procs":{"server":[1,144],"extensionHost":[1,124],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"prepared","rep":"2","stage":"notebook open","total":403,"kernel_slab":78,"procs":{"server":[1,185],"extensionHost":[1,141],"ptyHost":[1,26],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"prepared","rep":"tabs","stage":"notebook open","total":346,"kernel_slab":78,"procs":{"extensionHost":[1,142],"server":[1,128],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep-colab","rep":"2","stage":"notebook open","total":382,"kernel_slab":78,"procs":{"server":[1,176],"extensionHost":[1,130],"launcher":[1,25],"ptyHost":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep+trim","rep":"2","stage":"notebook open","total":291,"kernel_slab":78,"procs":{"extensionHost":[1,132],"server":[1,88],"launcher":[1,24],"ptyHost":[1,23],"fileWatcher":[1,19]}}
+{"variant":"prep+grace30","rep":"tabs","stage":"notebook open","total":404,"kernel_slab":78,"procs":{"server":[1,189],"extensionHost":[1,139],"launcher":[1,25],"ptyHost":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep+old128","rep":"2","stage":"terminal open","total":325,"kernel_slab":77,"procs":{"extensionHost":[1,142],"server":[1,107],"ptyHost":[1,27],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"prep+trim+old128","rep":"2","stage":"terminal open","total":253,"kernel_slab":77,"procs":{"extensionHost":[1,126],"server":[1,55],"ptyHost":[1,26],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"prep+builtins","rep":"2","stage":"terminal open","total":347,"kernel_slab":88,"procs":{"server":[1,144],"extensionHost":[1,124],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"prepared","rep":"2","stage":"terminal open","total":405,"kernel_slab":78,"procs":{"server":[1,185],"extensionHost":[1,141],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"prepared","rep":"tabs","stage":"terminal open","total":349,"kernel_slab":78,"procs":{"extensionHost":[1,142],"server":[1,128],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep-colab","rep":"2","stage":"terminal open","total":384,"kernel_slab":78,"procs":{"server":[1,176],"extensionHost":[1,130],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prep+trim","rep":"2","stage":"terminal open","total":289,"kernel_slab":78,"procs":{"extensionHost":[1,134],"server":[1,82],"launcher":[1,24],"ptyHost":[1,24],"fileWatcher":[1,19]}}
+{"variant":"prep+grace30","rep":"tabs","stage":"terminal open","total":344,"kernel_slab":78,"procs":{"extensionHost":[1,139],"server":[1,126],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"prepared","rep":"tabs","stage":"second browser","total":574,"kernel_slab":85,"procs":{"extensionHost":[2,253],"server":[1,199],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25]}}
+{"variant":"prep+grace30","rep":"tabs","stage":"second browser","total":563,"kernel_slab":85,"procs":{"extensionHost":[2,250],"server":[1,190],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25]}}
+{"variant":"prepared","rep":"tabs","stage":"second browser killed 50 s ago","total":574,"kernel_slab":85,"procs":{"extensionHost":[2,253],"server":[1,199],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25]}}
+{"variant":"prep+grace30","rep":"tabs","stage":"second browser killed 50 s ago","total":451,"kernel_slab":81,"procs":{"server":[1,190],"extensionHost":[1,140],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25]}}
+{"variant":"prepared","rep":"tabs","stage":"another tab","total":758,"kernel_slab":91,"procs":{"extensionHost":[3,363],"server":[1,228],"fileWatcher":[3,102],"ptyHost":[1,28],"launcher":[1,25],"pet":[3,4],"otherNode":[4,3]}}
+{"variant":"prep+grace30","rep":"tabs","stage":"another tab","total":558,"kernel_slab":84,"procs":{"extensionHost":[2,222],"server":[1,211],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25],"otherNode":[4,3]}}
+{"variant":"prepared","rep":"tabs","stage":"that tab closed","total":578,"kernel_slab":84,"procs":{"server":[1,228],"extensionHost":[2,225],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25],"otherNode":[4,3]}}
+{"variant":"prep+grace30","rep":"tabs","stage":"that tab closed","total":404,"kernel_slab":78,"procs":{"server":[1,211],"extensionHost":[1,111],"ptyHost":[1,28],"launcher":[1,25],"fileWatcher":[1,20],"otherNode":[4,3]}}
+{"variant":"all-old256","rep":"3","stage":"no browser","total":45,"kernel_slab":76,"procs":{"launcher":[1,21],"server":[1,21]}}
+{"variant":"prep+trim+old128","rep":"3","stage":"no browser","total":45,"kernel_slab":68,"procs":{"server":[1,21],"launcher":[1,20]}}
+{"variant":"all-semi1only","rep":"3","stage":"no browser","total":45,"kernel_slab":76,"procs":{"server":[1,21],"launcher":[1,20]}}
+{"variant":"all","rep":"3","stage":"no browser","total":45,"kernel_slab":76,"procs":{"server":[1,21],"launcher":[1,20]}}
+{"variant":"all-old256","rep":"3","stage":"connected","total":161,"kernel_slab":82,"procs":{"extensionHost":[1,68],"server":[1,49],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"prep+trim+old128","rep":"3","stage":"connected","total":166,"kernel_slab":74,"procs":{"extensionHost":[1,66],"server":[1,56],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"all","rep":"3","stage":"connected","total":160,"kernel_slab":82,"procs":{"extensionHost":[1,67],"server":[1,49],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"all-semi1only","rep":"3","stage":"connected","total":162,"kernel_slab":82,"procs":{"extensionHost":[1,67],"server":[1,50],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"all-old256","rep":"3","stage":"notebook open","total":231,"kernel_slab":84,"procs":{"extensionHost":[1,115],"server":[1,48],"ptyHost":[1,23],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"prep+trim+old128","rep":"3","stage":"notebook open","total":246,"kernel_slab":77,"procs":{"extensionHost":[1,125],"server":[1,54],"ptyHost":[1,23],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"all","rep":"3","stage":"notebook open","total":241,"kernel_slab":85,"procs":{"extensionHost":[1,115],"server":[1,58],"ptyHost":[1,23],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"all-semi1only","rep":"3","stage":"notebook open","total":232,"kernel_slab":85,"procs":{"extensionHost":[1,111],"server":[1,53],"ptyHost":[1,23],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"all-old256","rep":"3","stage":"terminal open","total":237,"kernel_slab":85,"procs":{"extensionHost":[1,119],"server":[1,48],"ptyHost":[1,24],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"prep+trim+old128","rep":"3","stage":"terminal open","total":249,"kernel_slab":77,"procs":{"extensionHost":[1,124],"server":[1,54],"ptyHost":[1,24],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"all","rep":"3","stage":"terminal open","total":235,"kernel_slab":85,"procs":{"extensionHost":[1,116],"server":[1,49],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"all-semi1only","rep":"3","stage":"terminal open","total":235,"kernel_slab":85,"procs":{"extensionHost":[1,115],"server":[1,51],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"stock","rep":"e2e-oc-today","stage":"no browser","total":56,"kernel_slab":66,"procs":{"server":[1,27],"launcher":[1,25]}}
+{"variant":"all-semi1only","rep":"e2e-pi","stage":"no browser","total":46,"kernel_slab":76,"procs":{"server":[1,21],"launcher":[1,20]}}
+{"variant":"all-semi1only","rep":"e2e-oc-heap","stage":"no browser","total":45,"kernel_slab":76,"procs":{"launcher":[1,20],"server":[1,20]}}
+{"variant":"all-semi1only","rep":"e2e-oc-mini","stage":"no browser","total":45,"kernel_slab":76,"procs":{"server":[1,20],"launcher":[1,20]}}
+{"variant":"all-semi1only","rep":"e2e-oc-heap","stage":"connected","total":165,"kernel_slab":82,"procs":{"extensionHost":[1,68],"server":[1,52],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"all-semi1only","rep":"e2e-pi","stage":"connected","total":161,"kernel_slab":82,"procs":{"extensionHost":[1,68],"server":[1,48],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"all-semi1only","rep":"e2e-oc-mini","stage":"connected","total":162,"kernel_slab":82,"procs":{"extensionHost":[1,68],"server":[1,49],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"stock","rep":"e2e-oc-today","stage":"connected","total":345,"kernel_slab":75,"procs":{"server":[1,162],"extensionHost":[1,112],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}}
+{"variant":"all-semi1only","rep":"e2e-pi","stage":"notebook open","total":233,"kernel_slab":84,"procs":{"extensionHost":[1,113],"server":[1,51],"ptyHost":[1,24],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"all-semi1only","rep":"e2e-oc-heap","stage":"notebook open","total":238,"kernel_slab":85,"procs":{"extensionHost":[1,116],"server":[1,54],"ptyHost":[1,23],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"all-semi1only","rep":"e2e-oc-mini","stage":"notebook open","total":234,"kernel_slab":84,"procs":{"extensionHost":[1,116],"server":[1,51],"ptyHost":[1,23],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"stock","rep":"e2e-oc-today","stage":"notebook open","total":503,"kernel_slab":79,"procs":{"server":[1,195],"extensionHost":[1,168],"jedi":[1,44],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,22],"jsonServer":[1,20]}}
+{"variant":"all-semi1only","rep":"e2e-oc-heap","stage":"terminal open","total":240,"kernel_slab":85,"procs":{"extensionHost":[1,118],"server":[1,52],"ptyHost":[1,24],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"all-semi1only","rep":"e2e-pi","stage":"terminal open","total":234,"kernel_slab":85,"procs":{"extensionHost":[1,114],"server":[1,48],"ptyHost":[1,26],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"all-semi1only","rep":"e2e-oc-mini","stage":"terminal open","total":236,"kernel_slab":85,"procs":{"extensionHost":[1,117],"server":[1,49],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"stock","rep":"e2e-oc-today","stage":"terminal open","total":463,"kernel_slab":80,"procs":{"extensionHost":[1,168],"server":[1,152],"jedi":[1,44],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,22],"jsonServer":[1,20]}}
+{"variant":"all-semi1only","rep":"e2e-pi","stage":"with pi and training","peak":726,"swap":0}
+{"variant":"stock","rep":"e2e-oc-today","stage":"with oc-today and training","peak":1354,"swap":449}
+{"variant":"all-semi1only","rep":"e2e-oc-heap","stage":"with oc-heap and training","peak":1050,"swap":137}
+{"variant":"all-semi1only","rep":"e2e-oc-mini","stage":"with oc-mini and training","peak":996,"swap":70}
+{"variant":"repo","rep":"r2","stage":"no browser","total":45,"kernel_slab":65,"procs":{"server":[1,20],"launcher":[1,20]}}
+{"variant":"repo","rep":"r1","stage":"no browser","total":45,"kernel_slab":65,"procs":{"server":[1,21],"launcher":[1,20]}}
+{"variant":"repo","rep":"env","stage":"no browser","total":45,"kernel_slab":65,"procs":{"server":[1,21],"launcher":[1,20]}}
+{"variant":"repo","rep":"env","stage":"connected","total":160,"kernel_slab":70,"procs":{"extensionHost":[1,67],"server":[1,48],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"repo","rep":"r2","stage":"connected","total":161,"kernel_slab":70,"procs":{"extensionHost":[1,67],"server":[1,50],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"repo","rep":"r1","stage":"connected","total":162,"kernel_slab":71,"procs":{"extensionHost":[1,67],"server":[1,51],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"repo","rep":"env","stage":"notebook open","total":234,"kernel_slab":73,"procs":{"extensionHost":[1,116],"server":[1,51],"ptyHost":[1,23],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"repo","rep":"r2","stage":"notebook open","total":233,"kernel_slab":73,"procs":{"extensionHost":[1,115],"server":[1,50],"ptyHost":[1,23],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"repo","rep":"r1","stage":"notebook open","total":237,"kernel_slab":73,"procs":{"extensionHost":[1,116],"server":[1,53],"ptyHost":[1,23],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"repo","rep":"r2","stage":"terminal open","total":235,"kernel_slab":74,"procs":{"extensionHost":[1,115],"server":[1,50],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"repo","rep":"env","stage":"terminal open","total":238,"kernel_slab":74,"procs":{"extensionHost":[1,117],"server":[1,51],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"repo","rep":"r1","stage":"terminal open","total":240,"kernel_slab":74,"procs":{"extensionHost":[1,117],"server":[1,53],"ptyHost":[1,24],"launcher":[1,21],"fileWatcher":[1,19]}}
+{"variant":"stock","rep":"k","stage":"no browser","total":55,"kernel_slab":66,"procs":{"server":[1,27],"launcher":[1,25]}}
+{"variant":"prepared","rep":"k","stage":"no browser","total":56,"kernel_slab":68,"procs":{"server":[1,27],"launcher":[1,25]}}
+{"variant":"repo","rep":"k","stage":"no browser","total":45,"kernel_slab":65,"procs":{"server":[1,20],"launcher":[1,20]}}
+{"variant":"repo","rep":"k","stage":"connected","total":158,"kernel_slab":71,"procs":{"extensionHost":[1,66],"server":[1,49],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"stock","rep":"k","stage":"connected","total":346,"kernel_slab":75,"procs":{"server":[1,164],"extensionHost":[1,112],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}}
+{"variant":"prepared","rep":"k","stage":"connected","total":275,"kernel_slab":75,"procs":{"server":[1,153],"extensionHost":[1,72],"launcher":[1,25],"fileWatcher":[1,20]}}
+{"variant":"repo","rep":"k","stage":"notebook open","total":236,"kernel_slab":73,"procs":{"extensionHost":[1,118],"server":[1,51],"ptyHost":[1,22],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"stock","rep":"k","stage":"notebook open","total":430,"kernel_slab":78,"procs":{"extensionHost":[1,169],"server":[1,164],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}}
+{"variant":"prepared","rep":"k","stage":"notebook open","total":367,"kernel_slab":78,"procs":{"server":[1,155],"extensionHost":[1,136],"launcher":[1,25],"ptyHost":[1,25],"fileWatcher":[1,21]}}
+{"variant":"repo","rep":"k","stage":"terminal open","total":239,"kernel_slab":74,"procs":{"extensionHost":[1,118],"server":[1,51],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}}
+{"variant":"prepared","rep":"k","stage":"terminal open","total":370,"kernel_slab":78,"procs":{"server":[1,155],"extensionHost":[1,136],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,21]}}
+{"variant":"stock","rep":"k","stage":"terminal open","total":432,"kernel_slab":78,"procs":{"extensionHost":[1,169],"server":[1,164],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}}
+{"variant":"repo","rep":"k2","stage":"no browser","total":45,"kernel_slab":65,"procs":{"server":[1,21],"launcher":[1,20]}}
+{"variant":"repo","rep":"r3","stage":"no browser","total":46,"kernel_slab":65,"procs":{"server":[1,21],"launcher":[1,21]}}
+{"variant":"repo","rep":"k2","stage":"connected","total":169,"kernel_slab":71,"procs":{"extensionHost":[1,73],"server":[1,50],"fileWatcher":[1,20],"launcher":[1,20]}}
+{"variant":"repo","rep":"r3","stage":"connected","total":170,"kernel_slab":71,"procs":{"extensionHost":[1,73],"server":[1,51],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"repo","rep":"k2","stage":"notebook open","total":253,"kernel_slab":74,"procs":{"extensionHost":[1,129],"server":[1,52],"ptyHost":[1,25],"fileWatcher":[1,21],"launcher":[1,20]}}
+{"variant":"repo","rep":"r3","stage":"notebook open","total":248,"kernel_slab":73,"procs":{"extensionHost":[1,125],"server":[1,52],"ptyHost":[1,25],"launcher":[1,21],"fileWatcher":[1,21]}}
+{"variant":"repo","rep":"k2","stage":"terminal open","total":256,"kernel_slab":74,"procs":{"extensionHost":[1,129],"server":[1,52],"ptyHost":[1,27],"fileWatcher":[1,21],"launcher":[1,20]}}
+{"variant":"repo","rep":"r3","stage":"terminal open","total":251,"kernel_slab":74,"procs":{"extensionHost":[1,126],"server":[1,51],"ptyHost":[1,27],"launcher":[1,21],"fileWatcher":[1,21]}}

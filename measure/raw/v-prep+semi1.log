@@ -1,0 +1,5 @@
+prep+semi1 1 no browser 47 {"server":[1,21],"launcher":[1,21]}
+prep+semi1 1 connected 233 {"server":[1,113],"extensionHost":[1,74],"launcher":[1,21],"fileWatcher":[1,21]}
+prep+semi1 1 notebook open 374 {"server":[1,162],"extensionHost":[1,139],"ptyHost":[1,25],"launcher":[1,21],"fileWatcher":[1,21]}
+prep+semi1 1 terminal open 374 {"server":[1,162],"extensionHost":[1,139],"ptyHost":[1,25],"launcher":[1,21],"fileWatcher":[1,21]}
+prep+semi1 notebook elements: 3

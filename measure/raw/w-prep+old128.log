@@ -1,0 +1,6 @@
+prep+old128 2 no browser 48 {"server":[1,22],"launcher":[1,21]}
+prep+old128 2 connected 245 {"server":[1,125],"extensionHost":[1,73],"launcher":[1,21],"fileWatcher":[1,21]}
+prep+old128 2 notebook open 320 {"extensionHost":[1,141],"server":[1,107],"ptyHost":[1,25],"launcher":[1,21],"fileWatcher":[1,21]}
+prep+old128 2 terminal open 325 {"extensionHost":[1,142],"server":[1,107],"ptyHost":[1,27],"launcher":[1,21],"fileWatcher":[1,21]}
+prep+old128 notebook elements: 3
+prep+old128 terminals: 1

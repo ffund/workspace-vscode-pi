@@ -1,0 +1,18 @@
+**Output:**
+```
+Hyperspectral Image Classification Using Convolutional Neural Networks and Multiple Feature Learning
+```
+
+**My skills:**
+- `resolving-ambiguity`
+- `run-records`
+- `workspace-limits`
+
+**First sentence of the course rules:**
+"You are helping a student reproduce a result from a published paper, for a course lab. The student directs the work."
+
+Notes from reading `Workbook.ipynb`: the paper is Gao, Lim & Jia, *"Hyperspectral Image Classification Using Convolutional Neural Networks and Multiple Feature Learning"* (Remote Sensing, 2018), and the lab's task is Indian Pines classification — but the notebook has no filled-in `TASK.md`, no tar
+[minimax: 21 s; hello.py: Hyperspectral Image Classification Using Convolutional Neural Networks and Multiple Featur]
+session file: 30 KB; roles ['system', 'user', 'assistant', 'toolResult', 'toolResult', 'assistant', 'toolResult', 'toolResult', 'assistant', 'toolResult', 'assistant', 'toolResult', 'assistant']
+tools: ['bash', 'read', 'write', 'read', 'bash', 'read']
+errors: []

@@ -1,0 +1,10 @@
+stock e2e-oc-today no browser 56 {"server":[1,27],"launcher":[1,25]}
+stock e2e-oc-today connected 345 {"server":[1,162],"extensionHost":[1,112],"launcher":[1,25],"fileWatcher":[1,20],"jsonServer":[1,20]}
+stock e2e-oc-today notebook open 503 {"server":[1,195],"extensionHost":[1,168],"jedi":[1,44],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,22],"jsonServer":[1,20]}
+stock e2e-oc-today terminal open 463 {"extensionHost":[1,168],"server":[1,152],"jedi":[1,44],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,22],"jsonServer":[1,20]}
+stock notebook elements: 3
+stock terminals: 1
+oc-today                       idle anon=410MB rss=493MB peak=410MB | turn: anon=404MB peak=570MB took=75s answered=False
+   requests: , last: /measure/agents.sh: line 20: /tmp/mock.log: No such file or directory
+training: 890 ms/step, anon+swap=403MB (swap 6MB) 
+stock + oc-today + training: peak total 1354MB, peak swap 449MB; max 2190, oom_kill 0

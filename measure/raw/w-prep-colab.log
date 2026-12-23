@@ -1,0 +1,6 @@
+prep-colab 2 no browser 56 {"server":[1,27],"launcher":[1,25]}
+prep-colab 2 connected 258 {"server":[1,134],"extensionHost":[1,74],"launcher":[1,25],"fileWatcher":[1,20]}
+prep-colab 2 notebook open 382 {"server":[1,176],"extensionHost":[1,130],"launcher":[1,25],"ptyHost":[1,25],"fileWatcher":[1,20]}
+prep-colab 2 terminal open 384 {"server":[1,176],"extensionHost":[1,130],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,20]}
+prep-colab notebook elements: 3
+prep-colab terminals: 1

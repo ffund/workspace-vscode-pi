@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -e
+
+if [[ -f "${PWD}/.env" ]]; then
+    set -a
+    source "${PWD}/.env"
+    set +a
+fi
+
+# Less memory for VS Code: return freed memory to the system, and collect garbage more often. preload.cjs keeps
+# these away from the student's notebooks and terminals.
+export MALLOC_ARENA_MAX=1 MALLOC_TRIM_THRESHOLD_=131072 MALLOC_MMAP_THRESHOLD_=65536
+export NODE_OPTIONS="--max-semi-space-size=1 --require=/opt/vscode-config/preload.cjs"
+
+# When a browser disconnects without closing the page, VS Code keeps its processes (110 MB and more) in case it comes back: for 3 hours by
+# default. After this time they are stopped, and with them that browser's notebook kernels and terminals. 10 minutes is also how long
+# PrairieLearn keeps a workspace running with no browser connected, so a student with one browser doesn't lose anything by it.
+exec /entrypoint.sh --reconnection-grace-time 600 "$@"

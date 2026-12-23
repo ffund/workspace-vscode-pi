@@ -1,0 +1,5 @@
+prep-jupyter 1 no browser 56 {"server":[1,27],"launcher":[1,25]}
+prep-jupyter 1 connected 285 {"server":[1,160],"extensionHost":[1,74],"launcher":[1,25],"fileWatcher":[1,21]}
+prep-jupyter 1 notebook open 372 {"server":[1,195],"extensionHost":[1,100],"launcher":[1,25],"ptyHost":[1,25],"fileWatcher":[1,21]}
+prep-jupyter 1 terminal open 379 {"server":[1,195],"extensionHost":[1,105],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,21]}
+prep-jupyter notebook elements: 3

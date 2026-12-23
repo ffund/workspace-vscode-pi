@@ -1,0 +1,6 @@
+repo r2 no browser 45 {"server":[1,20],"launcher":[1,20]}
+repo r2 connected 161 {"extensionHost":[1,67],"server":[1,50],"launcher":[1,20],"fileWatcher":[1,19]}
+repo r2 notebook open 233 {"extensionHost":[1,115],"server":[1,50],"ptyHost":[1,23],"launcher":[1,20],"fileWatcher":[1,19]}
+repo r2 terminal open 235 {"extensionHost":[1,115],"server":[1,50],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}
+repo notebook elements: 3
+repo terminals: 1

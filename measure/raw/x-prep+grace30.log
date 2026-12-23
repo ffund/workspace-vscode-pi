@@ -1,0 +1,10 @@
+prep+grace30 tabs no browser 56 {"server":[1,27],"launcher":[1,25]}
+prep+grace30 tabs connected 264 {"server":[1,141],"extensionHost":[1,73],"launcher":[1,25],"fileWatcher":[1,20]}
+prep+grace30 tabs notebook open 404 {"server":[1,189],"extensionHost":[1,139],"launcher":[1,25],"ptyHost":[1,25],"fileWatcher":[1,20]}
+prep+grace30 tabs terminal open 344 {"extensionHost":[1,139],"server":[1,126],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,20]}
+prep+grace30 notebook elements: 3
+prep+grace30 terminals: 1
+prep+grace30 tabs second browser 563 {"extensionHost":[2,250],"server":[1,190],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25]}
+prep+grace30 tabs second browser killed 50 s ago 451 {"server":[1,190],"extensionHost":[1,140],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25]}
+prep+grace30 tabs another tab 558 {"extensionHost":[2,222],"server":[1,211],"fileWatcher":[2,61],"ptyHost":[1,28],"launcher":[1,25],"otherNode":[4,3]}
+prep+grace30 tabs that tab closed 404 {"server":[1,211],"extensionHost":[1,111],"ptyHost":[1,28],"launcher":[1,25],"fileWatcher":[1,20],"otherNode":[4,3]}

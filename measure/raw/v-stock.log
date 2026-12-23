@@ -1,0 +1,5 @@
+stock 1 no browser 55 {"server":[1,26],"launcher":[1,24]}
+stock 1 connected 343 {"server":[1,160],"extensionHost":[1,114],"launcher":[1,24],"fileWatcher":[1,20],"jsonServer":[1,20]}
+stock 1 notebook open 508 {"server":[1,193],"extensionHost":[1,174],"jedi":[1,44],"ptyHost":[1,25],"launcher":[1,24],"fileWatcher":[1,22],"jsonServer":[1,20]}
+stock 1 terminal open 509 {"server":[1,193],"extensionHost":[1,174],"jedi":[1,44],"ptyHost":[1,26],"launcher":[1,24],"fileWatcher":[1,22],"jsonServer":[1,20]}
+stock notebook elements: 3

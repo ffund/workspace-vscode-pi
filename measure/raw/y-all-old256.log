@@ -1,0 +1,6 @@
+all-old256 3 no browser 45 {"launcher":[1,21],"server":[1,21]}
+all-old256 3 connected 161 {"extensionHost":[1,68],"server":[1,49],"launcher":[1,21],"fileWatcher":[1,19]}
+all-old256 3 notebook open 231 {"extensionHost":[1,115],"server":[1,48],"ptyHost":[1,23],"launcher":[1,21],"fileWatcher":[1,19]}
+all-old256 3 terminal open 237 {"extensionHost":[1,119],"server":[1,48],"ptyHost":[1,24],"launcher":[1,21],"fileWatcher":[1,19]}
+all-old256 notebook elements: 3
+all-old256 terminals: 1

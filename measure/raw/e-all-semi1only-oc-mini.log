@@ -1,0 +1,10 @@
+all-semi1only e2e-oc-mini no browser 45 {"server":[1,20],"launcher":[1,20]}
+all-semi1only e2e-oc-mini connected 162 {"extensionHost":[1,68],"server":[1,49],"launcher":[1,20],"fileWatcher":[1,19]}
+all-semi1only e2e-oc-mini notebook open 234 {"extensionHost":[1,116],"server":[1,51],"ptyHost":[1,23],"launcher":[1,20],"fileWatcher":[1,19]}
+all-semi1only e2e-oc-mini terminal open 236 {"extensionHost":[1,117],"server":[1,49],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}
+all-semi1only notebook elements: 3
+all-semi1only terminals: 1
+oc-mini                        idle anon=335MB rss=413MB peak=335MB | turn: anon=205MB peak=335MB took=75s answered=False
+   requests: , last: /measure/agents.sh: line 20: /tmp/mock.log: No such file or directory
+training: 1045 ms/step, anon+swap=390MB (swap 0MB) 
+all-semi1only + oc-mini + training: peak total 996MB, peak swap 70MB; max 1658, oom_kill 0

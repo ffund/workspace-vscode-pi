@@ -1,0 +1,2 @@
+oc-mini                        idle anon=215MB rss=296MB peak=297MB | turn: anon=307MB peak=338MB took=8s answered=True
+   requests: 14, last: request 350KB tools=11 toolresults=12

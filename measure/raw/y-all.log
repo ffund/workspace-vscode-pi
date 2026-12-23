@@ -1,0 +1,6 @@
+all 3 no browser 45 {"server":[1,21],"launcher":[1,20]}
+all 3 connected 160 {"extensionHost":[1,67],"server":[1,49],"launcher":[1,20],"fileWatcher":[1,19]}
+all 3 notebook open 241 {"extensionHost":[1,115],"server":[1,58],"ptyHost":[1,23],"launcher":[1,20],"fileWatcher":[1,19]}
+all 3 terminal open 235 {"extensionHost":[1,116],"server":[1,49],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}
+all notebook elements: 3
+all terminals: 1

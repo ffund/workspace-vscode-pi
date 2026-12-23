@@ -1,0 +1,5 @@
+prepared 1 no browser 55 {"server":[1,26],"launcher":[1,25]}
+prepared 1 connected 257 {"server":[1,133],"extensionHost":[1,73],"launcher":[1,25],"fileWatcher":[1,21]}
+prepared 1 notebook open 346 {"extensionHost":[1,138],"server":[1,131],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,21]}
+prepared 1 terminal open 346 {"extensionHost":[1,138],"server":[1,131],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,21]}
+prepared notebook elements: 3

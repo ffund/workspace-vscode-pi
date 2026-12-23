@@ -1,0 +1,18 @@
+```
+Hyperspectral Image Classification Using Convolutional Neural Networks and Multiple Feature Learning
+```
+Note: there's no `paper/` folder in the workspace yet — I took the title from the heading of `Workbook.ipynb` (Gao, Lim, and Jia, *Remote Sensing*, 2018). Also, `TASK.md` doesn't exist in the workspace yet.
+
+**My skill names:**
+1. `resolving-ambiguity` — for details the paper doesn't settle (you decide those)
+2. `run-records` — logging every training/eval run as a JSON line in `runs/runs.jsonl`
+3. `workspace-limits` — working within ~1 GB RAM / 1 CPU constraints
+
+**First sentence of my course rules:**
+> "The student directs the work."
+
+(Full first line of the workspace addendum: "You are helping a student reproduce a result from a published paper, for a course lab. The student directs the work.")
+[qwen3: 32 s; hello.py: Hyperspectral Image Classification Using Convolutional Neural Networks and Multiple Featur]
+session file: 23 KB; roles ['system', 'user', 'assistant', 'toolResult', 'toolResult', 'assistant', 'toolResult', 'assistant', 'toolResult', 'assistant', 'toolResult', 'assistant']
+tools: ['bash', 'read', 'read', 'write', 'bash']
+errors: []

@@ -1,0 +1,2 @@
+oc-today                       idle anon=463MB rss=566MB peak=701MB | turn: anon=552MB peak=606MB took=9s answered=True
+   requests: 14, last: request 350KB tools=11 toolresults=12

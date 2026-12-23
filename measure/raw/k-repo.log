@@ -1,0 +1,14 @@
+repo k no browser 45 {"server":[1,20],"launcher":[1,20]}
+repo k connected 158 {"extensionHost":[1,66],"server":[1,49],"launcher":[1,20],"fileWatcher":[1,19]}
+repo k notebook open 236 {"extensionHost":[1,118],"server":[1,51],"ptyHost":[1,22],"launcher":[1,20],"fileWatcher":[1,19]}
+repo k terminal open 239 {"extensionHost":[1,118],"server":[1,51],"ptyHost":[1,24],"launcher":[1,20],"fileWatcher":[1,19]}
+repo notebook elements: 3
+repo terminals: 1
+kernels after Ctrl+Enter: 0
+kernels after the Run button: 1
+output shown: true
+/usr/lib/code-server/lib/node /usr/lib/code-server/out/node/entry  => NODE_OPTIONS=--max-semi-space-size=1 --require=/opt/vscode-config/preload.cjs MALLOC_MMAP_THRESHOLD_=65536 MALLOC_ARENA_MAX=1 MALLOC_TRIM_THRESHOLD_=131072 
+/usr/lib/code-server/lib/node --dns-result-order=ipv4first /usr/lib/code-server/lib/vscode => MALLOC_MMAP_THRESHOLD_=65536 MALLOC_ARENA_MAX=1 MALLOC_TRIM_THRESHOLD_=131072 
+sleep 987  => 
+/home/coder/.venv/bin/python -m ipykernel_launcher --f=/home/coder/.local/share/jupyter/ru => MALLOC_MMAP_THRESHOLD_=65536 MALLOC_ARENA_MAX=1 MALLOC_TRIM_THRESHOLD_=131072 
+bash -c for p in $(pgrep -f '[i]pykernel_launcher|^sleep 987|extensionHost|out/node/entry' =>

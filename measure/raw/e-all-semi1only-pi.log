@@ -1,0 +1,10 @@
+all-semi1only e2e-pi no browser 46 {"server":[1,21],"launcher":[1,20]}
+all-semi1only e2e-pi connected 161 {"extensionHost":[1,68],"server":[1,48],"launcher":[1,21],"fileWatcher":[1,19]}
+all-semi1only e2e-pi notebook open 233 {"extensionHost":[1,113],"server":[1,51],"ptyHost":[1,24],"launcher":[1,21],"fileWatcher":[1,19]}
+all-semi1only e2e-pi terminal open 234 {"extensionHost":[1,114],"server":[1,48],"ptyHost":[1,26],"launcher":[1,21],"fileWatcher":[1,19]}
+all-semi1only notebook elements: 3
+all-semi1only terminals: 1
+pi                             idle anon=62MB rss=114MB peak=73MB | turn: anon=73MB peak=73MB took=9s answered=True
+   requests: 13, last: request 305KB tools=5 toolresults=12 
+training: 1271 ms/step, anon+swap=390MB (swap 0MB) 
+all-semi1only + pi + training: peak total 726MB, peak swap 0MB; max 402, oom_kill 0

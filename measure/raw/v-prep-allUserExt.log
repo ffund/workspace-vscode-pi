@@ -1,0 +1,5 @@
+prep-allUserExt 1 no browser 56 {"server":[1,27],"launcher":[1,25]}
+prep-allUserExt 1 connected 232 {"server":[1,121],"extensionHost":[1,62],"launcher":[1,25],"fileWatcher":[1,20]}
+prep-allUserExt 1 notebook open 272 {"server":[1,161],"extensionHost":[1,62],"launcher":[1,25],"fileWatcher":[1,20]}
+prep-allUserExt 1 terminal open 304 {"server":[1,162],"extensionHost":[1,67],"ptyHost":[1,25],"launcher":[1,25],"fileWatcher":[1,20]}
+prep-allUserExt notebook elements: 3

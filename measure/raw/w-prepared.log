@@ -1,0 +1,6 @@
+prepared 2 no browser 55 {"server":[1,26],"launcher":[1,25]}
+prepared 2 connected 272 {"server":[1,146],"extensionHost":[1,76],"launcher":[1,25],"fileWatcher":[1,21]}
+prepared 2 notebook open 403 {"server":[1,185],"extensionHost":[1,141],"ptyHost":[1,26],"launcher":[1,25],"fileWatcher":[1,21]}
+prepared 2 terminal open 405 {"server":[1,185],"extensionHost":[1,141],"ptyHost":[1,27],"launcher":[1,25],"fileWatcher":[1,21]}
+prepared notebook elements: 3
+prepared terminals: 1

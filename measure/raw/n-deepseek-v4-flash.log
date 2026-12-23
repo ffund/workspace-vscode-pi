@@ -1,0 +1,5 @@
+400: {"message":"DeepSeek V4.1 reasoning_effort must be low, high, xhigh, max, or an integer within [1, 100] in chat_template_kwargs","type":"BadRequestError","param":null,"code":400}
+[deepseek-v4-flash: 6 s; hello.py: python3: can't open file '/home/coder/workspace/hello.py': [Errno 2] No such file or direc]
+session file: 10 KB; roles ['system', 'user', 'assistant']
+tools: []
+errors: ['400: {"message":"DeepSeek V4.1 reasoning_effort must be low, high, xhigh, max, or an integer within [1, 100] in chat_template_kwargs","type":"BadRequestError","param":null,"code":400}']

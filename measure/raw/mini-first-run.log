@@ -1,0 +1,17 @@
+full + heap setting #1             idle rss=436MB anon=336MB procs=1 peak=670MB | after a turn rss=487MB peak=660MB answered=True
+mini + heap setting #1             idle rss=289MB anon=209MB procs=1 peak=514MB | after a turn rss=376MB peak=590MB answered=True
+full + heap setting #2             idle rss=459MB anon=359MB procs=1 peak=653MB | after a turn rss=496MB peak=665MB answered=True
+mini + heap setting #2             idle rss=315MB anon=234MB procs=1 peak=499MB | after a turn rss=376MB peak=581MB answered=True
+full + heap setting #3             idle rss=459MB anon=359MB procs=1 peak=748MB | after a turn rss=492MB peak=634MB answered=False
+mini + heap setting #3             idle rss=293MB anon=213MB procs=1 peak=513MB | after a turn rss=379MB peak=551MB answered=True
+mini, screen text                  idle rss=294MB anon=215MB procs=1 peak=499MB | after a turn rss=379MB peak=550MB answered=True
+                                                                                                                     BUILD  ⬝⬝■■■■■■ esc interrupt                                                                        9.1K · ctrl+p cmd                      2
+
+zebra42                                                                                                                 
+
+▣ Build · Model default · 5.3s                                                                                                                                                                                                                                                                                                                                                                         BUILD                                                                                                9.2K · ctrl+p cmd 
+headless server (serve)            idle rss=223MB anon=161MB procs=1 peak=246MB
+mini, no heap setting              idle rss=301MB anon=221MB procs=1 peak=549MB | after a turn rss=437MB peak=663MB answered=True
+full, no heap setting              idle rss=549MB anon=449MB procs=1 peak=836MB | after a turn rss=599MB peak=805MB answered=True
+
+[exited with code 0]
