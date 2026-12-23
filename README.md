@@ -6,8 +6,6 @@ It is set up so that VS Code, the agent and a small training run fit together in
 - `pi/`: configuration of the agent
   - `models.json`: the NRP models, with the key from the environment variable `NRP_API_KEY`; and a free model from Kilo that needs no key,
     which is used when there is no NRP key
-  - `labs/repro/`: rules (`AGENTS.md`) and skills for the course's reproducibility labs. They are loaded only if the environment has
-    `PI_LAB=repro`, which a question can set in the `.env` file that it puts in the workspace.
   - `extensions/plan-mode`: the agent starts in plan mode, where it can't edit files. `/plan` or Ctrl+Alt+P switches.
   - `extensions/question.ts`: the agent can ask the student to choose between options
   - `extensions/keyless-kilo.ts`: lets pi use Kilo without a key

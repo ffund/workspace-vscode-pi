@@ -90,6 +90,6 @@ plan mode and transcript with deepseek-v4-flash.
 
 ## `2026-12-23.2`
 - Kilo's free model without a key (refuses pi's placeholder key; `keyless-kilo.ts` removes it). About 35-40 s per reply when tested.
-- The lab's rules and skills load only with `PI_LAB=repro`.
+- No rules or skills for a particular lab in the image.
 - `tour.mjs` does the course's tour question in the browser (key from `.env`, `pi` in the terminal, agent's questions, plan, execute, Run
   button): passed, and the course's grader gave the result full marks.

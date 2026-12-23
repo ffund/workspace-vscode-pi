@@ -5,12 +5,6 @@ C=/opt/pi-config
 export PI_CODING_AGENT_DIR="${PI_CODING_AGENT_DIR:-/tmp/pi-config}"
 mkdir -p "${PI_CODING_AGENT_DIR}"
 cp "${C}/models.json" "${PI_CODING_AGENT_DIR}/models.json"
-# Rules and skills for one kind of question, for example PI_LAB=repro in the .env file that the question puts in the workspace.
-LAB=()
-if [[ -n "${PI_LAB:-}" && -d "${C}/labs/${PI_LAB}" ]]; then
-    cp "${C}/labs/${PI_LAB}/AGENTS.md" "${PI_CODING_AGENT_DIR}/AGENTS.md"   # loaded in every session
-    LAB=(--skill "${C}/labs/${PI_LAB}/skills")
-fi
 [[ -f "${PI_CODING_AGENT_DIR}/settings.json" ]] || cp "${C}/settings.json" "${PI_CODING_AGENT_DIR}/settings.json"
 # The sessions are kept in the workspace home, so that they are still there when the workspace is launched again.
 export PI_CODING_AGENT_SESSION_DIR=/home/coder/workspace/.pi-sessions PI_TELEMETRY=0
@@ -23,4 +17,4 @@ if [[ -z "${NRP_API_KEY:-}" || "${NRP_API_KEY}" == "xxx" ]]; then
     unset NRP_API_KEY
     FALLBACK=(--provider kilo-anon --model kilo-auto/free)
 fi
-exec /opt/node/bin/pi --plan "${LAB[@]}" "${FALLBACK[@]}" "$@"
+exec /opt/node/bin/pi --plan "${FALLBACK[@]}" "$@"
