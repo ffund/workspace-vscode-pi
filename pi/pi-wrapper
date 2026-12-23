@@ -5,11 +5,22 @@ C=/opt/pi-config
 export PI_CODING_AGENT_DIR="${PI_CODING_AGENT_DIR:-/tmp/pi-config}"
 mkdir -p "${PI_CODING_AGENT_DIR}"
 cp "${C}/models.json" "${PI_CODING_AGENT_DIR}/models.json"
-cp "${C}/AGENTS.md" "${PI_CODING_AGENT_DIR}/AGENTS.md"   # global rules, loaded in every session
+# Rules and skills for one kind of question, for example PI_LAB=repro in the .env file that the question puts in the workspace.
+LAB=()
+if [[ -n "${PI_LAB:-}" && -d "${C}/labs/${PI_LAB}" ]]; then
+    cp "${C}/labs/${PI_LAB}/AGENTS.md" "${PI_CODING_AGENT_DIR}/AGENTS.md"   # loaded in every session
+    LAB=(--skill "${C}/labs/${PI_LAB}/skills")
+fi
 [[ -f "${PI_CODING_AGENT_DIR}/settings.json" ]] || cp "${C}/settings.json" "${PI_CODING_AGENT_DIR}/settings.json"
 # The sessions are kept in the workspace home, so that they are still there when the workspace is launched again.
 export PI_CODING_AGENT_SESSION_DIR=/home/coder/workspace/.pi-sessions PI_TELEMETRY=0
 # No downloads and no "update available" notice at startup (requests to the model are not affected). rg and fd are in the image.
 export PI_OFFLINE=1
 case "${1:-}" in install|remove|uninstall|update|list|config|auth|mcp) exec /opt/node/bin/pi "$@";; esac
-exec /opt/node/bin/pi --plan "$@"
+# Without a key for NRP ("xxx" is the default in the PrairieLearn questions), start with Kilo's free model, and don't offer the NRP models.
+FALLBACK=()
+if [[ -z "${NRP_API_KEY:-}" || "${NRP_API_KEY}" == "xxx" ]]; then
+    unset NRP_API_KEY
+    FALLBACK=(--provider kilo-anon --model kilo-auto/free)
+fi
+exec /opt/node/bin/pi --plan "${LAB[@]}" "${FALLBACK[@]}" "$@"

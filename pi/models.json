@@ -81,6 +81,30 @@
           }
         }
       ]
+    },
+    "kilo-anon": {
+      "name": "Kilo (free, no key)",
+      "baseUrl": "https://api.kilo.ai/api/gateway",
+      "api": "openai-completions",
+      "apiKey": "none",
+      "models": [
+        {
+          "id": "kilo-auto/free",
+          "name": "Kilo Auto Free",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 128000,
+          "maxTokens": 16384,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        }
+      ]
     }
   }
 }

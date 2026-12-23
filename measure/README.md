@@ -87,3 +87,9 @@ plan mode and transcript with deepseek-v4-flash.
 - VS Code with notebook and terminal: 287, 289, 281, 265 MB. More than the 251 above because the base image now has VS Code 1.141 (was
   1.131): the file watcher is 41 MB in place of 21.
 - With pi working through the scripted session and a training run: peak 801 and 774 MB, no swap (2 runs).
+
+## `2026-12-23.2`
+- Kilo's free model without a key (refuses pi's placeholder key; `keyless-kilo.ts` removes it). About 35-40 s per reply when tested.
+- The lab's rules and skills load only with `PI_LAB=repro`.
+- `tour.mjs` does the course's tour question in the browser (key from `.env`, `pi` in the terminal, agent's questions, plan, execute, Run
+  button): passed, and the course's grader gave the result full marks.
