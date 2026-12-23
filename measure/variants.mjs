@@ -15,6 +15,7 @@ const moreBuiltins = aside(B, "copilot microsoft-authentication ms-vscode.js-deb
 const trim = { MALLOC_ARENA_MAX: "1", MALLOC_TRIM_THRESHOLD_: "131072", MALLOC_MMAP_THRESHOLD_: "65536" };
 const grace = ["--reconnection-grace-time", "60"];
 export default {
+  image: { setup: [], env: {}, args: [] }, // the image as it is: use with IMAGE=ffund/workspace-vscode-pi:<tag>
   // the files of this repo, on the old image: what its Dockerfile does to VS Code
   repo: { setup: ["bash /repo/vscode/remove-extensions.sh", "python3 /repo/vscode/settings.py", "chown coder /home/coder/.local/share/code-server/User/settings.json", "mkdir -p /opt/vscode-config && cp /repo/vscode/preload.cjs /opt/vscode-config/",
     "cp /repo/vscode/workspace-entrypoint /usr/local/bin/workspace-entrypoint"], env: {}, args: [] },

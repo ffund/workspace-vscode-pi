@@ -14,4 +14,4 @@ It is set up so that VS Code, the agent and a small training run fit together in
 
 Students start the agent with `pi` in the terminal; `pi -c` continues the last session, and `/resume` lists earlier ones.
 
-Build: `docker build -t <name> .`
+Build: `docker build -t <name> .`, then test it with `measure/test-image.sh`. Published as [`ffund/workspace-vscode-pi`](https://hub.docker.com/r/ffund/workspace-vscode-pi).

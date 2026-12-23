@@ -9,6 +9,9 @@ echo '{"providers":{"mock":{"baseUrl":"http://127.0.0.1:9999/v1","api":"openai-c
 X=/opt/node/lib/node_modules/@earendil-works/pi-coding-agent/examples/extensions
 PI="pi --provider mock --model mock --session-dir /home/coder/workspace/.pi-sessions -e $X/plan-mode -e $X/question.ts --skill /opt/opencode-config/skills --append-system-prompt /opt/opencode-config/AGENTS.md"
 R="python3 /measure/agent.py"
+if [ -d /opt/pi-config ]; then # the pi image: its own settings, with the fake model
+  cp /opt/pi-config/settings.json /opt/pi-config/AGENTS.md $PI_CODING_AGENT_DIR/; export PI_OFFLINE=1 PI_CODING_AGENT_SESSION_DIR=/home/coder/workspace/.pi-sessions; PI="/opt/node/bin/pi --provider mock --model mock --plan"
+fi
 case $1 in
  oc-today) export BUN_JSC_forceRAMSize=8589934592; $R "$1" 1 opencode;;
  oc-heap) $R "$1" 1 opencode;;

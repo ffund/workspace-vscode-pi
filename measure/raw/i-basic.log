@@ -1,0 +1,20 @@
+coder
+/usr/local/bin/pi
+/home/coder/.venv/bin/python
+/usr/bin/rg
+/usr/local/bin/fd
+/usr/bin/pdftotext
+/usr/local/bin/cloudflared
+1.5.2
+/home/coder/workspace
+drwxr-xr-x 2 coder coder 4096 Nov  4 16:51 .
+2.9.1+cpu 3.4.1 4.7.0
+google.colab
+ms-python.python
+ms-python.vscode-python-envs
+ms-toolsai.jupyter
+ms-toolsai.jupyter-keymap
+ms-toolsai.jupyter-renderers
+default start: http 200
+USER     COMMAND
+coder    dumb-init /usr/bin/code-server --auth none --disable-update-check --disable-telemetry --bind-addr 0.0.0.0:8080 . --reconnection-grace-time 600 --enable-proposed-api ms-toolsai.jupyter

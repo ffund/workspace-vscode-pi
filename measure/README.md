@@ -80,3 +80,10 @@ disconnect test). Agents: `agents.sh` in the container, with `mock_llm.py`. pi w
 - In December, VS Code typed Ctrl+C and `source .../activate` into a terminal and stopped OpenCode there. `ctrlc.mjs` starts a program in a
   terminal while VS Code is loading: in 3 runs each it kept running, both in the Fa26 image and with this repo's settings. So the problem was
   not reproduced, and the settings that turn activation off are not proven to be what prevents it.
+
+## The built image, `ffund/workspace-vscode-pi:2026-12-23`
+Tests: `test-image.sh <image> <log folder>`. All passed: default start, Ctrl+Enter, kernels and terminals without VS Code's memory settings,
+plan mode and transcript with deepseek-v4-flash.
+- VS Code with notebook and terminal: 287, 289, 281, 265 MB. More than the 251 above because the base image now has VS Code 1.141 (was
+  1.131): the file watcher is 41 MB in place of 21.
+- With pi working through the scripted session and a training run: peak 801 and 774 MB, no swap (2 runs).

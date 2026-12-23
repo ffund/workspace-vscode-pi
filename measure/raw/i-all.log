@@ -1,0 +1,10 @@
+image t2 no browser 46 {"server":[1,21],"launcher":[1,20]}
+image t2 connected 256 {"extensionHost":[1,103],"server":[1,55],"fileWatcher":[1,41],"ptyHost":[1,26],"launcher":[1,21]}
+image t2 notebook open 283 {"extensionHost":[1,131],"server":[1,57],"fileWatcher":[1,41],"ptyHost":[1,26],"launcher":[1,21]}
+image t2 terminal open 289 {"extensionHost":[1,133],"server":[1,57],"fileWatcher":[1,41],"ptyHost":[1,27],"launcher":[1,21]}
+image notebook elements: 3
+image terminals: 1
+pi                             idle anon=0MB rss=0MB peak=74MB | turn: anon=0MB peak=0MB took=0s answered=False
+   requests: , last: /measure/agents.sh: line 20: /tmp/mock.log: No such file or directory
+training: 345 ms/step, anon+swap=405MB (swap 0MB) 
+image + pi + training: peak total 717MB, peak swap 0MB; max 0, oom_kill 0

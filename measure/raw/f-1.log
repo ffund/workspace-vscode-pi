@@ -1,0 +1,10 @@
+image f1 no browser 46 {"server":[1,22],"launcher":[1,21]}
+image f1 connected 251 {"extensionHost":[1,104],"server":[1,52],"fileWatcher":[1,41],"ptyHost":[1,26],"launcher":[1,21]}
+image f1 notebook open 289 {"extensionHost":[1,131],"server":[1,60],"fileWatcher":[1,41],"ptyHost":[1,26],"launcher":[1,21]}
+image f1 terminal open 281 {"extensionHost":[1,133],"server":[1,52],"fileWatcher":[1,41],"ptyHost":[1,27],"launcher":[1,21]}
+image notebook elements: 3
+image terminals: 1
+pi                             idle anon=79MB rss=128MB peak=79MB | turn: anon=84MB peak=99MB took=4s answered=True
+   requests: 13, last: request 306KB tools=6 toolresults=12 
+training: 309 ms/step, anon+swap=402MB (swap 0MB) 
+image + pi + training: peak total 801MB, peak swap 0MB; max 0, oom_kill 0
